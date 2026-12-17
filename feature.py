@@ -1,2 +1,2 @@
-fee="photo"
-num=2
+fee="canvas"
+num=1
