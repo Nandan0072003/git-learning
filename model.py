@@ -1,1 +1,1 @@
-model ="gemini"
+model ="gpt"
